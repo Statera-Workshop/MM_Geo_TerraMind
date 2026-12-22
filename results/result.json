@@ -1,0 +1,17 @@
+{
+ "name": "pub_terramind",
+ "group": "PUB_A",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "loads, stable output (example input only)",
+ "metric": "output shape",
+ "value": null,
+ "chance": null,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.009,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-22 15:50",
+ "notes": "TerraMind 1.0 (Jakubik et al. 2025) via terratorch BACKBONE_REGISTRY, S2L2A input; output (2, 196, 768); example input only (no matching data on the server); seed 777"
+}
